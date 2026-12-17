@@ -1,4 +1,8 @@
-sim/
+sim/work/
+sim/covhtml/
+sim/*.ucdb
+sim/transcript
+sim/program.hex
 work/
 xcelium.d/
 *.log

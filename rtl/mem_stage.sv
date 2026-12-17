@@ -14,7 +14,7 @@ module mem_stage (
     initial for (int i = 0; i < 256; i++) dmem[i] = 32'b0;
 
     // write: at the clock edge, only for sw
-    always_ff @(posedge clk) begin
+    always @(posedge clk) begin
         if (MemWrite) dmem[address[9:2]] <= write_data;
     end
 
