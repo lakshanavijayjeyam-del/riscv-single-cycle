@@ -1,0 +1,8 @@
+sim/
+work/
+xcelium.d/
+*.log
+*.wlf
+*.vcd
+*.shm
+obj_dir/
